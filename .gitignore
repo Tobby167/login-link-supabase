@@ -1,0 +1,7 @@
+# Ignore sensitive configuration files
+success/config.js
+config.js
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
